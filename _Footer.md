@@ -1,1 +1,1 @@
-[Go Back](https://github.com/CMPUT301W21T34/TrialRun/wiki)
+[Home](https://github.com/CMPUT301W21T34/TrialRun/wiki)
