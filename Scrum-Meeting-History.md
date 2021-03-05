@@ -22,4 +22,4 @@
 * ect
 
 **roulette**
-* ect
+* [Histogram Functionality](https://github.com/CMPUT301W21T34/TrialRun/issues/36)
