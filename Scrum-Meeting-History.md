@@ -1,25 +1,17 @@
 
 
 ***
-## Date: xxxx
+## Date: March 10th 2021
 ### **Assigned Tasks**
 
-**tingzhou**
-* task 1
-* task 2
-
 **nz2**
-* task 3
-* task 4
-
-**yongxin1**
-* ect
+* Unsure
 
 **jche**
-* ect
+* Unsure
 
 **Songhao**
-* ect
+* Unsure
 
 **roulette**
-* [Histogram Functionality](https://github.com/CMPUT301W21T34/TrialRun/issues/36)
+* Unsure
