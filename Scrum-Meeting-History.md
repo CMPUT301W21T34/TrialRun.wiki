@@ -5,13 +5,13 @@
 ### **Assigned Tasks**
 
 **nz2**
-* Unsure
+* had to leave
 
 **jche**
-* Unsure
+* Trying to implement drawer navigation bar
 
 **Songhao**
-* Unsure
+* Catching up on labs to be able to help
 
 **roulette**
-* Unsure
+* Trying to implement firebase
