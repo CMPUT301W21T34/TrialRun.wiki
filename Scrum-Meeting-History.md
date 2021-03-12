@@ -1,5 +1,21 @@
+***
+## Date: March 11th 2021
+### **Assigned Tasks**
+
+**nz2**: Making UML adjustments
+
+**tingzhou**: Storyboard ideas
+
+**jche**: Fine tuning navigation bar
+
+**Songhao**: Storyboard ideas
+
+**roulette**: Storyboard ideas
+
+**yongxin1**: Storyboard ideas
 
 ***
+
 ## Date: March 10th 2021
 ### **Assigned Tasks**
 
