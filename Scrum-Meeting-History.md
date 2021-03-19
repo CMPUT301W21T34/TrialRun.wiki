@@ -5,7 +5,7 @@
 
 **roulette**: Firebase working with class managers and login page
 
-**Songhao**: tbh
+**Songhao**: Updating storyboards
 
 ***
 ## Date: March 14th 2021
