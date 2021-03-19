@@ -1,4 +1,11 @@
 ***
+## Date: March 14th 2021
+### **Assigned Tasks**
+**jche**: Fine tuning navigation bar
+
+**roulette**: Firebase working with class managers and login page
+
+***
 ## Date: March 11th 2021
 ### **Assigned Tasks**
 
