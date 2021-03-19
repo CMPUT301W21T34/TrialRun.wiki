@@ -1,4 +1,13 @@
 ***
+## Date: March 18th 2021
+### **Assigned Tasks**
+**jche**: Implementing user profile user stories
+
+**roulette**: Firebase working with class managers and login page
+
+**Songhao**: tbh
+
+***
 ## Date: March 14th 2021
 ### **Assigned Tasks**
 **jche**: Fine tuning navigation bar
