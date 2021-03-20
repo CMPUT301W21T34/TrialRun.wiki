@@ -3,7 +3,7 @@
 ### **Assigned Tasks**
 **jche**: Implementing user profile user stories
 
-**roulette**: Firebase working with class managers and login page
+**roulette**: Updating UML, implementing trials, more class manager init stuff
 
 **Songhao**: Updating storyboards
 
