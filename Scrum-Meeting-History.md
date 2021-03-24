@@ -1,7 +1,7 @@
 ## Date: March 11th 2021
 ### **Assigned Tasks**
 
-**nz2**: ?
+**nz2**: Histograms / plotgraphs / statistics
 
 **jche**: reworking UML + home page (showing subscribed experiments/managed experiments)
 
