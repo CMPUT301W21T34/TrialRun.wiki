@@ -1,3 +1,16 @@
+## Date: March 11th 2021
+### **Assigned Tasks**
+
+**nz2**: ?
+
+**jche**: reworking UML + home page (showing subscribed experiments/managed experiments)
+
+**Songhao**: Java docs for all undocumented functions/classes + keeping consistent coding conventions
+
+**roulette**: implementing the experimenter / manage experiments page
+
+**yongxin1**: dropped the course
+
 ***
 ## Date: March 18th 2021
 ### **Assigned Tasks**
