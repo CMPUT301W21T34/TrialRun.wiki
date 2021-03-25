@@ -11,6 +11,8 @@
 
 **yongxin1**: dropped the course
 
+**tingzhao**: didn't show up
+
 ***
 ## Date: March 18th 2021
 ### **Assigned Tasks**
