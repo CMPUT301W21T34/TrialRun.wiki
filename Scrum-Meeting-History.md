@@ -1,3 +1,14 @@
+## Date: March 25th 2021
+### **Assigned Tasks**
+
+**jche**: home page (showing subscribed experiments/managed experiments)
+
+**Songhao**: Java docs for all undocumented functions/classes + keeping consistent coding conventions
+
+**roulette**: Create experiments / edit them + finish implementing the rest of the experimenter code, begin on unit testing
+
+***
+
 ## Date: March 23rd 2021
 ### **Assigned Tasks**
 
