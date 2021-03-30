@@ -1,3 +1,19 @@
+## Date: March 29rd 2021
+### **Assigned Tasks**
+
+**nz2**: Histograms / plotgraphs / statistics user stories
+
+**jche**: reworking UML + home page (showing subscribed experiments/managed experiments) + other stuff
+
+**Songhao**: Java docs for all undocumented functions/classes + keeping consistent coding conventions
+
+**roulette**: Unit tests + making mock database to allow for testing + adding submitting trials
+
+**yongxin1**: dropped the course
+
+**tingzhao**: Histograms / Plot Graphs / statistics user stories
+
+***
 ## Date: March 25th 2021
 ### **Assigned Tasks**
 
